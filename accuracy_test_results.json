@@ -1,0 +1,45 @@
+{
+  "timestamp": "2025-08-10 23:22:15",
+  "model": "gemini-1.5-flash",
+  "settings": {
+    "similarity_threshold": 0.7,
+    "max_context_length": 6000,
+    "embedding_model": "sentence-transformers/all-mpnet-base-v2"
+  },
+  "summary": {
+    "avg_confidence": 1.0,
+    "avg_keyword_score": 0.7,
+    "questions_tested": 4,
+    "overall_accuracy": "\ud83d\udfe2 EXCELLENT"
+  },
+  "detailed_results": [
+    {
+      "question": "What is the grace period for premium payment?",
+      "confidence": 1.0,
+      "keyword_score": 0.75,
+      "processing_time": 2.703866958618164,
+      "accuracy_score": "\u2705 Good"
+    },
+    {
+      "question": "What is the waiting period for pre-existing diseases?",
+      "confidence": 1.0,
+      "keyword_score": 0.8,
+      "processing_time": 1.429565191268921,
+      "accuracy_score": "\u2705 Good"
+    },
+    {
+      "question": "Does this policy cover maternity expenses?",
+      "confidence": 1.0,
+      "keyword_score": 0.5,
+      "processing_time": 1.5315229892730713,
+      "accuracy_score": "\u2705 Good"
+    },
+    {
+      "question": "What is the No Claim Discount (NCD)?",
+      "confidence": 1.0,
+      "keyword_score": 0.75,
+      "processing_time": 1.740659475326538,
+      "accuracy_score": "\u2705 Good"
+    }
+  ]
+}

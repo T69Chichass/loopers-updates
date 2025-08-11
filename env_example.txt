@@ -1,0 +1,20 @@
+# LLM-Powered Intelligent Query–Retrieval System Configuration
+
+# Gemini API Configuration
+GEMINI_API_KEY=AIzaSyDWa0Y9QTvKJgf8OlYmQsUtJb9lcxUFUD0
+
+# File Paths
+FAISS_INDEX_PATH=./embeddings/
+MODEL_CACHE_DIR=./models/
+TEMP_DIR=./temp/
+
+# API Configuration
+API_TOKEN=66c272350145dbd2c98576a1ae3f62bacfcd74a73ceab1546744e495b65d67e4
+
+# Performance Settings
+BATCH_SIZE=32
+MAX_QUESTIONS_PER_REQUEST=20
+SIMILARITY_THRESHOLD=0.7
+
+# Logging
+LOG_LEVEL=INFO

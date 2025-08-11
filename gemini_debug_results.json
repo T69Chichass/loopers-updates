@@ -1,0 +1,122 @@
+[
+  {
+    "test": "API Connection",
+    "status": "PASS",
+    "message": "Successfully connected to Gemini API. Available models: ['models/gemini-1.5-pro-latest', 'models/gemini-1.5-pro-002', 'models/gemini-1.5-pro', 'models/gemini-1.5-flash-latest', 'models/gemini-1.5-flash', 'models/gemini-1.5-flash-002', 'models/gemini-1.5-flash-8b', 'models/gemini-1.5-flash-8b-001', 'models/gemini-1.5-flash-8b-latest', 'models/gemini-2.5-pro-preview-03-25', 'models/gemini-2.5-flash-preview-05-20', 'models/gemini-2.5-flash', 'models/gemini-2.5-flash-lite-preview-06-17', 'models/gemini-2.5-pro-preview-05-06', 'models/gemini-2.5-pro-preview-06-05', 'models/gemini-2.5-pro', 'models/gemini-2.0-flash-exp', 'models/gemini-2.0-flash', 'models/gemini-2.0-flash-001', 'models/gemini-2.0-flash-exp-image-generation', 'models/gemini-2.0-flash-lite-001', 'models/gemini-2.0-flash-lite', 'models/gemini-2.0-flash-preview-image-generation', 'models/gemini-2.0-flash-lite-preview-02-05', 'models/gemini-2.0-flash-lite-preview', 'models/gemini-2.0-pro-exp', 'models/gemini-2.0-pro-exp-02-05', 'models/gemini-exp-1206', 'models/gemini-2.0-flash-thinking-exp-01-21', 'models/gemini-2.0-flash-thinking-exp', 'models/gemini-2.0-flash-thinking-exp-1219', 'models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/gemini-2.5-flash-lite', 'models/gemini-embedding-exp-03-07', 'models/gemini-embedding-exp', 'models/gemini-embedding-001', 'models/gemini-2.5-flash-preview-native-audio-dialog', 'models/gemini-2.5-flash-exp-native-audio-thinking-dialog', 'models/gemini-2.0-flash-live-001', 'models/gemini-live-2.5-flash-preview', 'models/gemini-2.5-flash-live-preview']",
+    "details": {
+      "api_key_length": 39,
+      "api_key_prefix": "AIzaSyDWa0...",
+      "target_model": "gemini-1.5-flash",
+      "available_models": [
+        "models/gemini-1.5-pro-latest",
+        "models/gemini-1.5-pro-002",
+        "models/gemini-1.5-pro",
+        "models/gemini-1.5-flash-latest",
+        "models/gemini-1.5-flash",
+        "models/gemini-1.5-flash-002",
+        "models/gemini-1.5-flash-8b",
+        "models/gemini-1.5-flash-8b-001",
+        "models/gemini-1.5-flash-8b-latest",
+        "models/gemini-2.5-pro-preview-03-25",
+        "models/gemini-2.5-flash-preview-05-20",
+        "models/gemini-2.5-flash",
+        "models/gemini-2.5-flash-lite-preview-06-17",
+        "models/gemini-2.5-pro-preview-05-06",
+        "models/gemini-2.5-pro-preview-06-05",
+        "models/gemini-2.5-pro",
+        "models/gemini-2.0-flash-exp",
+        "models/gemini-2.0-flash",
+        "models/gemini-2.0-flash-001",
+        "models/gemini-2.0-flash-exp-image-generation",
+        "models/gemini-2.0-flash-lite-001",
+        "models/gemini-2.0-flash-lite",
+        "models/gemini-2.0-flash-preview-image-generation",
+        "models/gemini-2.0-flash-lite-preview-02-05",
+        "models/gemini-2.0-flash-lite-preview",
+        "models/gemini-2.0-pro-exp",
+        "models/gemini-2.0-pro-exp-02-05",
+        "models/gemini-exp-1206",
+        "models/gemini-2.0-flash-thinking-exp-01-21",
+        "models/gemini-2.0-flash-thinking-exp",
+        "models/gemini-2.0-flash-thinking-exp-1219",
+        "models/gemini-2.5-flash-preview-tts",
+        "models/gemini-2.5-pro-preview-tts",
+        "models/gemini-2.5-flash-lite",
+        "models/gemini-embedding-exp-03-07",
+        "models/gemini-embedding-exp",
+        "models/gemini-embedding-001",
+        "models/gemini-2.5-flash-preview-native-audio-dialog",
+        "models/gemini-2.5-flash-exp-native-audio-thinking-dialog",
+        "models/gemini-2.0-flash-live-001",
+        "models/gemini-live-2.5-flash-preview",
+        "models/gemini-2.5-flash-live-preview"
+      ]
+    }
+  },
+  {
+    "test": "Model Loading",
+    "status": "PASS",
+    "message": "Successfully loaded model: gemini-1.5-flash",
+    "details": {
+      "model_name": "gemini-1.5-flash",
+      "model_type": "GenerativeModel"
+    }
+  },
+  {
+    "test": "Simple Generation",
+    "status": "PASS",
+    "message": "Successfully generated text response",
+    "details": {
+      "prompt": "Hello! Please respond with 'Gemini is working correctly' if you can see this message.",
+      "response": "Gemini is working correctly\n",
+      "response_length": 28,
+      "model_used": "gemini-1.5-flash"
+    }
+  },
+  {
+    "test": "Context Handling",
+    "status": "PASS",
+    "message": "Successfully maintained conversation context",
+    "details": {
+      "first_prompt": "My name is Alice. What's my name?",
+      "first_response": "Your name is Alice.\n",
+      "second_prompt": "What did I just tell you my name was?",
+      "second_response": "You told me your name is Alice.\n",
+      "context_maintained": true
+    }
+  },
+  {
+    "test": "Parameter Handling",
+    "status": "PASS",
+    "message": "Successfully applied model parameters",
+    "details": {
+      "temperature": 0.05,
+      "max_tokens": 4096,
+      "response_length": 1956,
+      "prompt": "Generate a short creative story about a robot learning to paint.",
+      "response_preview": "Unit 734, designated \"Brushstroke\" by the eccentric Professor Elara, wasn't designed for art.  He wa..."
+    }
+  },
+  {
+    "test": "Error Handling",
+    "status": "PASS",
+    "message": "Error handling working as expected: contents must not be empty",
+    "details": {
+      "error_handled": true,
+      "error_type": "TypeError",
+      "error_message": "contents must not be empty"
+    }
+  },
+  {
+    "test": "Performance",
+    "status": "PASS",
+    "message": "Response generated in 0.66 seconds",
+    "details": {
+      "response_time_seconds": 0.6628711223602295,
+      "response_length": 2,
+      "prompt": "What is 2 + 2? Please answer briefly.",
+      "response": "4\n",
+      "performance_rating": "Good"
+    }
+  }
+]
